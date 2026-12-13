@@ -1,0 +1,9 @@
+# Default owner for everthing in this repository
+*                         @YOUR-USERNAME
+
+# Rate tables and their validator: Rates & Billing owner
+/rates/                   @YOUR-USERNAME
+/scripts/check-rates.js   @YOUR-USERNAME
+
+# CI and repository configuration: platform owner 
+/.github/                 @YOUR-USERNAME
