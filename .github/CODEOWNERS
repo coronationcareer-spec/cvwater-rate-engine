@@ -1,9 +1,9 @@
 # Default owner for everthing in this repository
-*                         @YOUR-USERNAME
+*                         coronationcareer-spec
 
 # Rate tables and their validator: Rates & Billing owner
-/rates/                   @YOUR-USERNAME
-/scripts/check-rates.js   @YOUR-USERNAME
+/rates/                   coronationcareer-spec
+/scripts/check-rates.js   coronationcareer-spec
 
 # CI and repository configuration: platform owner 
-/.github/                 @YOUR-USERNAME
+/.github/                 coronationcareer-spec
